@@ -1,0 +1,18 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Kesava Kumar illustration</title>
+  <desc id="desc">Abstract portrait icon with blue and purple gradient shapes.</desc>
+  <rect width="320" height="320" rx="60" fill="#EEF2FF"/>
+  <circle cx="243" cy="82" r="54" fill="#A5B4FC" fill-opacity="0.35"/>
+  <circle cx="88" cy="256" r="66" fill="#6366F1" fill-opacity="0.16"/>
+  <path d="M162 110C135.5 110 114 131.5 114 158V238C114 264.5 135.5 286 162 286H194C220.5 286 242 264.5 242 238V158C242 131.5 220.5 110 194 110H162Z" fill="#0F172A"/>
+  <path d="M170 122C145 122 126.5 141.7 126.5 167.4C126.5 191.9 145 213 170 213H187C212 213 231.5 191.9 231.5 167.4C231.5 141.7 212 122 187 122H170Z" fill="#F9DDB8"/>
+  <path d="M152 182C152 182 161 194 172 194C183 194 192 182 192 182L213 163C214 150 206 138 194 135C182 132 170 141 168 153L152 182Z" fill="#111827"/>
+  <path d="M114 186C114 186 126 177 138 177C150 177 162 186 162 186V231H114V186Z" fill="#111827"/>
+  <path d="M194 186C194 186 206 177 218 177C230 177 242 186 242 186V231H194V186Z" fill="#111827"/>
+  <path d="M136 140C137 112 160 90 188 90C214 90 236 112 237 140C237 146 231 152 224 152H146C139 152 133 146 136 140Z" fill="#111827"/>
+  <path d="M151 150C160 126 182 108 207 110C221 112 234 121 242 135C186 135 160 169 151 150Z" fill="#F59E0B" fill-opacity="0.2"/>
+  <path d="M165 150C171 130 192 116 214 118C223 119 232 124 238 133C216 139 193 148 165 150Z" fill="#0F172A" fill-opacity="0.15"/>
+  <circle cx="170" cy="172" r="8" fill="#111827"/>
+  <circle cx="208" cy="172" r="8" fill="#111827"/>
+  <path d="M174 210C184 218 194 218 204 210" stroke="#8B5E34" stroke-width="9" stroke-linecap="round"/>
+</svg>
