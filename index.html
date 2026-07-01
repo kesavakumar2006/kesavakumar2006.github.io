@@ -1,121 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kesava Kumar | Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="top-nav">
-        <div class="logo">Kesava<span>Kumar</span></div>
-        <nav class="nav-links">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kesavakumar S | Portfolio</title>
+  <meta name="description" content="Portfolio of Kesavakumar S - Computer Science and Design Student, Aspiring UI/UX Designer and Frontend Developer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
 
-      <main>
-        <section class="hero" id="about">
-          <div class="hero-copy">
-            <p class="eyebrow">Software Developer</p>
-            <h1>Building thoughtful digital experiences.</h1>
-            <p class="hero-text">
-              I’m Kesava, a passionate developer focused on crafting clean, scalable, and
-              human-centered web applications.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#projects">View Projects</a>
-              <a class="btn btn-secondary" href="#contact">Contact Me</a>
-            </div>
-          </div>
-          <div class="hero-card" aria-label="Profile summary">
-            <div class="hero-avatar">
-              <img src="assets/images/profile.svg" alt="Kesava Kumar profile illustration" />
-            </div>
-            <div class="hero-card-body">
-              <span class="card-badge">Available for freelance</span>
-              <h2>Full-stack web developer</h2>
-              <p>JavaScript • React • Node.js • Cloud</p>
-            </div>
-          </div>
-        </section>
+<body>
+  <div id="loader">Loading...</div>
+  <div class="cursor"></div>
 
-        <section class="skills-section" id="skills">
-          <div class="section-heading">
-            <p class="eyebrow">Skills</p>
-            <h2>What I work with</h2>
-          </div>
-          <div class="skills-grid">
-            <article class="skill-card">
-              <h3>Frontend</h3>
-              <p>React, HTML5, CSS3, TypeScript, responsive UI systems.</p>
-            </article>
-            <article class="skill-card">
-              <h3>Backend</h3>
-              <p>Node.js, REST APIs, authentication, efficient data flows.</p>
-            </article>
-            <article class="skill-card">
-              <h3>Cloud & Tools</h3>
-              <p>GitHub, AWS, Docker, CI/CD, and performance monitoring.</p>
-            </article>
-          </div>
-        </section>
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">Kesavakumar<span>.</span></h2>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+  </header>
 
-        <section class="projects-section" id="projects">
-          <div class="section-heading">
-            <p class="eyebrow">Projects</p>
-            <h2>Selected work</h2>
-          </div>
-          <div class="projects-grid">
-            <article class="project-card">
-              <div class="project-top">
-                <span>01</span>
-                <span>Web App</span>
-              </div>
-              <h3>Smart Commerce Dashboard</h3>
-              <p>Analytics-focused platform for inventory insights and sales reporting.</p>
-            </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>02</span>
-                <span>UI System</span>
-              </div>
-              <h3>Brand Experience Studio</h3>
-              <p>Reusable design system that streamlines product launches and marketing pages.</p>
-            </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>03</span>
-                <span>Open Source</span>
-              </div>
-              <h3>Developer Toolkit</h3>
-              <p>Collection of productivity tools for shipping faster, cleaner software.</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="contact-section" id="contact">
-          <div class="section-heading">
-            <p class="eyebrow">Contact</p>
-            <h2>Let’s build something great.</h2>
-          </div>
-          <div class="contact-card">
-            <a href="mailto:hello@kesavakumar.dev">hello@kesavakumar.dev</a>
-          </div>
-        </section>
-      </main>
+  <section id="home" class="hero">
+    <div class="hero-content reveal">
+      <p class="tag">Hello, I'm</p>
+      <h1>Kesavakumar S</h1>
+      <h2><span id="typing"></span></h2>
+      <p>
+        I am a Computer Science and Design student at SRM Easwari Engineering College
+        with a passion for UI/UX Design, Frontend Development, Artificial Intelligence,
+        and emerging technologies.
+      </p>
+      <div class="buttons">
+        <a href="assets/resume/resume.pdf" class="btn" download>Download Resume</a>
+        <a href="#projects" class="btn secondary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
     </div>
+  </section>
 
-    <script src="script.js"></script>
-  </body>
+  <section id="about" class="section reveal">
+    <h2>About Me</h2>
+    <div class="card-grid">
+      <div class="card">🎨 Passion for UI/UX Design</div>
+      <div class="card">💻 Frontend Development</div>
+      <div class="card">🧠 Problem Solving</div>
+      <div class="card">✨ Creativity</div>
+      <div class="card">📚 Continuous Learning</div>
+      <div class="card">🤖 AI & Future Technologies</div>
+    </div>
+  </section>
+
+  <section id="education" class="section reveal">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="timeline-card">
+        <h3>SRM Easwari Engineering College</h3>
+        <p>B.E. Computer Science and Design</p>
+        <span>2025–2028 | Currently Pursuing</span>
+      </div>
+      <div class="timeline-card">
+        <h3>TVS Polytechnic College</h3>
+        <p>Technical Education</p>
+      </div>
+      <div class="timeline-card">
+        <h3>Narayana E-Techno School</h3>
+        <span>2020–2025</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section reveal">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-box"><h3>Programming</h3><p>C, Java, Python, HTML, CSS, JavaScript</p></div>
+      <div class="skill-box"><h3>UI/UX</h3><p>Figma, Wireframing, Prototyping, User Research, Design Systems</p></div>
+      <div class="skill-box"><h3>Frontend</h3><p>Responsive Web Design, HTML, CSS, JavaScript</p></div>
+      <div class="skill-box"><h3>Editing</h3><p>Video Editing, Audio Editing, Basic VFX</p></div>
+      <div class="skill-box"><h3>Soft Skills</h3><p>Leadership, Creativity, Critical Thinking, Teamwork, Communication</p></div>
+      <div class="skill-box"><h3>Languages</h3><p>English, Tamil</p></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section reveal">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="image-placeholder">Project Image</div>
+        <h3>Hand Gesture Recognition</h3>
+        <p>AI-based computer vision project for recognizing hand gestures.</p>
+        <span>Python</span><span>OpenCV</span><span>Machine Learning</span>
+        <div><a href="#" class="small-btn">GitHub</a><a href="#" class="small-btn">Live Demo</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="image-placeholder">Project Image</div>
+        <h3>AI-Powered Gamified Recycling System</h3>
+        <p>Smart recycling solution using AI, computer vision, IoT, and reward-based engagement.</p>
+        <span>Python</span><span>AI</span><span>Raspberry Pi</span><span>IoT</span>
+        <div><a href="#" class="small-btn">GitHub</a><a href="#" class="small-btn">Live Demo</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="image-placeholder">Project Image</div>
+        <h3>Student Management System</h3>
+        <p>Desktop application for managing student records efficiently.</p>
+        <span>Java</span><span>Database</span><span>GUI</span>
+        <div><a href="#" class="small-btn">GitHub</a><a href="#" class="small-btn">Live Demo</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="internships" class="section reveal">
+    <h2>Internships</h2>
+    <div class="card-grid">
+      <div class="card">Zidio Development Company</div>
+      <div class="card">InternPe</div>
+      <div class="card">Multitech System Company</div>
+      <div class="card">Sritech Company</div>
+    </div>
+  </section>
+
+  <section id="certifications" class="section reveal">
+    <h2>Certifications</h2>
+    <div class="card-grid">
+      <div class="card">UI/UX Design</div>
+      <div class="card">Web Development</div>
+      <div class="card">Artificial Intelligence</div>
+      <div class="card">Cloud Computing</div>
+    </div>
+  </section>
+
+  <section id="contact" class="section reveal">
+    <h2>Contact</h2>
+    <p>📍 Molivakkam, Chennai, Tamil Nadu – 600125</p>
+    <p>📧 <a href="mailto:kesavakumarkee424@gmail.com">kesavakumarkee424@gmail.com</a></p>
+    <p>📞 <a href="tel:+919944900625">+91 9944900625</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Kesavakumar S. All Rights Reserved.</p>
+    <a href="#home">Back to Top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
